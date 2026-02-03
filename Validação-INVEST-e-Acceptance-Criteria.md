@@ -1,4 +1,4 @@
-## 3. Validação INVEST e Acceptance Criteria
+## Validação INVEST e Acceptance Criteria
 
 ### 📋 Critérios de Aceitação (BDD Format)
 
