@@ -1,3 +1,4 @@
+Modelo de IA utilizado: Deepseek V3.2
 # Prompts Requisitos e User Stories
 
 
