@@ -4,14 +4,6 @@ Aqui está a **Documentação Sequencial Detalhada**, organizada cronologicament
 
 ---
 
-# 📝 Logbook de Desenvolvimento: EV Trip Assistant
-**Aluno:** [Seu Nome]
-**Projeto:** Back-end Modular para Aplicação de VEs
-
-Este documento registra a sequência exata de prompts (interações) e a cadeia lógica de decisões técnicas tomadas durante o desenvolvimento do sistema.
-
----
-
 ### 🟢 Fase 1: Fundação e Estrutura
 
 #### 1. O Prompt Inicial (Kick-off)
