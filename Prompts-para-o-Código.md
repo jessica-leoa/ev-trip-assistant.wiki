@@ -1,3 +1,6 @@
+Modelo de IA utilizado: IA Studio
+
+Histórico dos Prompts gerados pela própria IA:
 Compreendi. Seu professor quer ver a **história real** da construção, ou seja, o "diário de bordo" do desenvolvimento: o que foi pedido, qual problema surgiu, como foi resolvido e como passamos para a próxima etapa.
 
 Aqui está a **Documentação Sequencial Detalhada**, organizada cronologicamente conforme nossa interação real.
