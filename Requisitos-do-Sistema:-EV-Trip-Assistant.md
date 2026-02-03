@@ -117,6 +117,6 @@
 
 ### RNF08 – Limitações Externas
 - **RNF08.1:** Dependência de quotas das APIs externas  
-  *(OpenChargeMap, OSRM, Google Gemini)*.
-- **RNF08.2:** A precisão dos dados de recarga depende da atualização da base do **OpenChargeMap**.
+  *(Here map, OSRM, Google Gemini)*.
+- **RNF08.2:** A precisão dos dados de recarga depende da atualização da base do **Here map**.
 - **RNF08.3:** Cálculos de rota limitados pela precisão do **OSRM / OpenStreetMap**.
